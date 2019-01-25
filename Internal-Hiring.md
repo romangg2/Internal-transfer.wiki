@@ -3,7 +3,7 @@ Interested in joining another team at Mapbox? Here are some guidelines to help y
 
 
 
-1. **Look at our career page** for any roles we are currently hiring for.
+1. **Look at our [career page](https://www.mapbox.com/careers/)** for any roles we are currently hiring for.
 ![](https://d2mxuefqeaa7sj.cloudfront.net/s_7816ABFDE93144C0C16C405FFCA2D310BE0DC9B3F0038A0CB3272C51F0B9B4C4_1548444043100_Screen+Shot+2019-01-25+at+11.20.27+AM.png)
 
 
