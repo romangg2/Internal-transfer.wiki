@@ -29,7 +29,7 @@ Interested in joining another team at Mapbox? Here are some guidelines to help y
 
 
 
-6. **DO NOT USE your own name**, when applying. Please make up a realistic name. Example: Conor Lewis. 
+6. **DO NOT USE your own name**, when applying. Please make up a realistic name. Ex: Conor Lewis. 
 ![](https://d2mxuefqeaa7sj.cloudfront.net/s_7816ABFDE93144C0C16C405FFCA2D310BE0DC9B3F0038A0CB3272C51F0B9B4C4_1548452825704_Screen+Shot+2019-01-25+at+1.45.51+PM.png)
 
 
@@ -49,6 +49,7 @@ Interested in joining another team at Mapbox? Here are some guidelines to help y
 
 9. Roman or Sarah will make sure your account is private and write your real name in the application where others can’t see it (except recruiters, site admins, and the hiring manager for that role).
   - _You will not be able to access your profile_. 
+
 ![](https://d2mxuefqeaa7sj.cloudfront.net/s_7816ABFDE93144C0C16C405FFCA2D310BE0DC9B3F0038A0CB3272C51F0B9B4C4_1548454204109_Screen+Shot+2019-01-25+at+2.05.07+PM.png)
 
 ![](https://d2mxuefqeaa7sj.cloudfront.net/s_7816ABFDE93144C0C16C405FFCA2D310BE0DC9B3F0038A0CB3272C51F0B9B4C4_1548454256189_Screen+Shot+2019-01-25+at+1.57.45+PM.png)
