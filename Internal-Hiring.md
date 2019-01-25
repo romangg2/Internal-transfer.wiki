@@ -30,6 +30,7 @@ Interested in joining another team at Mapbox? Here are some guidelines to help y
 
 
 6. **DO NOT USE your own name**, when applying. Please make up a realistic name. Ex: Conor Lewis. 
+
 ![](https://d2mxuefqeaa7sj.cloudfront.net/s_7816ABFDE93144C0C16C405FFCA2D310BE0DC9B3F0038A0CB3272C51F0B9B4C4_1548452825704_Screen+Shot+2019-01-25+at+1.45.51+PM.png)
 
 
