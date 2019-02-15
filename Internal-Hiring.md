@@ -64,5 +64,8 @@ Interested in joining another team at Mapbox? Here are some guidelines to help y
 
 
 
-11. After all interviews are concluded, the hiring team will debrief. If hired, the individual will inform their current manager, and work together with their new manager to figure out a transition plan (TODO - link to HR policy, target 2-3 weeks transition, anything over 3 weeks must get approval.)tion plan. 
+11. **You will be treated as an external candidate** when interviewing. Please be prepare for hard level questions that we ask all candidates. We are happy to set up a Prep-Call with one of our recruiters to help you through this step.
 
+
+
+12. After all interviews are concluded, the hiring team will debrief. If hired, the individual will inform their current manager, and work together with their new manager to figure out a transition plan (TODO - link to HR policy, target 2-3 weeks transition, anything over 3 weeks must get approval.)
