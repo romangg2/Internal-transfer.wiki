@@ -1,5 +1,10 @@
 
-Interested in joining another team at Mapbox? Here are some guidelines to help you branch out. Please remember that you must be in your current role for at least 12 months and in good standing.* (to add more verbiage once we have final from HR team) 
+Interested in joining another team at Mapbox? Here are some guidelines to help you branch out.  (Please see [HR Policy](https://hey.mapbox.com/manager-resources/internal-transfers/)) 
+
+
+- To be eligible, the internal applicant must have 12 months of tenure in their current role before moving internally.
+- The internal applicant should have demonstrated strong performance and be in good standing. Employees currently on a Performance Improvement Plan are not eligible.
+- If you are not sure of your eligibility, please ask your VP or HR Business Partner if you are eligible.
 
 
 
@@ -68,4 +73,4 @@ Interested in joining another team at Mapbox? Here are some guidelines to help y
 
 
 
-12. After all interviews are concluded, the hiring team will debrief. If hired, the individual will inform their current manager, and work together with their new manager to figure out a transition plan (TODO - link to HR policy, target 2-3 weeks transition, anything over 3 weeks must get approval.)
+12. After all interviews are concluded, the hiring team will debrief. If hired, the individual will inform their current manager, and work together with their new manager to figure out a transition plan ([HR Policy](https://hey.mapbox.com/manager-resources/internal-transfers/), target 2-3 weeks transition, anything over 3 weeks must get approval.)
