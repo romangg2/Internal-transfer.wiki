@@ -80,6 +80,6 @@ Interested in joining another team at Mapbox? Here are some guidelines to help y
 12. You will be **treated as an external candidate** when interviewing. Please prepare for hard level questions that we ask all candidates. We are happy to set up a Prep-Call with one of our recruiters to help you through this step.
 
 
-13. After all interviews are concluded, the hiring team will debrief. HRBP will work with the individual to figure out a transition plan if hired. (HR policy, target 2 weeks transition, anything over 2 weeks must get approval.)* 
+13. After all interviews are concluded, the hiring team will debrief. HRBP will work with the individual to figure out a transition plan if hired. ([HR policy](https://hey.mapbox.com/manager-resources/internal-transfers/), target 2 weeks transition, anything over 2 weeks must get approval.)* 
 
 
