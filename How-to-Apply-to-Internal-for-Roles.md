@@ -14,7 +14,7 @@ Interested in joining another team at Mapbox? Here are some guidelines to help y
 
 
 
-2. You have the option to Contact the hiring manager to **set up a meeting** in order to discuss the role a bit more. Please ping Talent Ops (Roman Guerrero or Sarah Mangano) if you don’t know the hiring manager. 
+2. You have the option of Contacting the hiring manager to **set up a meeting** in order to discuss the role a bit more. Please ping Talent Ops (Roman Guerrero or Sarah Mangano) if you don’t know the hiring manager. 
   - When scheduling a meeting, please make sure to mark the event **Private** in your calendar invite.
 ![](https://d2mxuefqeaa7sj.cloudfront.net/s_7816ABFDE93144C0C16C405FFCA2D310BE0DC9B3F0038A0CB3272C51F0B9B4C4_1548444264608_Screen+Shot+2019-01-25+at+11.23.02+AM.png)
 
